@@ -1,0 +1,50 @@
+env/
+# Python environment directories
+env/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Package and build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtualenv and packaging
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+.profile_default/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Data files
+data/raw/*.csv
+data/processed/
+
+# Local model artifacts / planned outputs
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local architecture artifact duplicate
+architecture finale.png
